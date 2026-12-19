@@ -2,6 +2,7 @@
 betterleaks = "latest"
 dotnet = "10"
 editorconfig-checker = "latest"
+"github:caniko/pkl-lsp" = "latest"
 "github:mhersson/mpls" = "latest"
 hk = "latest"
 jactionlint = "latest"

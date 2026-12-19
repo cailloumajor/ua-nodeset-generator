@@ -12,6 +12,10 @@ auto-format = true
 command = "mpls"
 args = ["--theme", "dark", "--enable-emoji", "--full-sync"]
 
+[language-server.pkl-lsp]
+command = "pkl-lsp"
+args = ["--stdio"]
+
 [language-server.rumdl]
 command = "rumdl"
 args = ["server"]
