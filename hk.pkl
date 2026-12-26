@@ -35,7 +35,11 @@ exclude = List("CHANGELOG.md", "dotnet-tools.json", "schema/*.schema.json", "tes
 hooks {
   ["commit-msg"] {
     steps {
-      ["check-conventional-commit"] = Builtins.check_conventional_commit
+      ["cocogitto-commit-msg"] = (Builtins.cocogitto_commit_msg) {
+        check = (Builtins.cocogitto_commit_msg.check) {
+          command = "cog --quiet verify --ignore-merge-commits --file {{commit_msg_file}}"
+        }
+      }
     }
   }
 }
