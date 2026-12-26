@@ -1,6 +1,7 @@
 [tools]  # tombi: format.rules.table-keys-order = "ascending"
 arbitre = "latest"
 betterleaks = "latest"
+cocogitto = "latest"
 dotnet = "10"
 editorconfig-checker = "latest"
 "github:caniko/pkl-lsp" = "latest"
